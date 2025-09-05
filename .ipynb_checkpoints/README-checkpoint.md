@@ -37,7 +37,7 @@ Correlation of pollutants with AQI:
     Humidity (%)       -0.010
     SO₂ (ppb)          -0.011
     CO (ppm)           -0.027
-
+![AQI correlation](images/aqi_dist.jpeg)
 
 Observations:
 
@@ -59,6 +59,8 @@ Resutls:
 | Random Forest     | 0.59  | 2.62   | 0.997 |
 | XGBoost           | 1.02  | 3.21   | 0.996 |
 
+![Model Comparison](images/plot1.jpeg)
+
 Observations:
 
     Linear Regression: Reasonable baseline (~73% R²), but underfits.
@@ -72,6 +74,8 @@ Compairson of Models:
 | MAE    | 21.81             | **0.59**      | 1.02    |
 | RMSE   | 26.53             | **2.62**      | 3.21    |
 | R²     | 0.727             | **0.997**     | 0.996   |
+
+![Metrics](images/model_perf.jpeg)
 
 Key Takeaways:
 
